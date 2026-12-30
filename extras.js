@@ -1,7 +1,7 @@
 // აქ შეცვალე: სახელები, წერილი და ფოტოები
 const PERSONAL = {
   names: "დაიებო",            
-  letter: "გილოცავთ 2027 წელს! ვიმედოვნებ რომ ეს წელი იქნება წარმატებული და რაც ჩაგიფიქრებიათ იმას მიაღწევთ. ბედნიერები იყავით!",
+  letter: "გილოცავთ 2027 წელს! ვიმედოვნებ რომ ეს წელი იქნება წარმატებული და რაც ჩაიფიქრეთ იმას მიაღწევთ. ბედნიერები იყავით!",
   photos: []                       // მაგ. ["photo1.jpg","photo2.jpg"] (ფაილები index.html-ის გვერდით)
 };
 const el=(tag,id,text,parent=document.body)=>{const e=document.createElement(tag); if(id)e.id=id; e.textContent=text||''; parent.appendChild(e); return e;};
