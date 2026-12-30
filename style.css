@@ -1,0 +1,12 @@
+:root{color-scheme:dark;--bg:#050508}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg)}
+canvas{position:fixed;inset:0;display:block;z-index:2}
+#glow{position:fixed;inset:0;opacity:0;transition:opacity 2.5s;
+ background:radial-gradient(ellipse 45% 45% at 52% 42%,rgba(190,45,115,.34),transparent 70%),radial-gradient(ellipse at 15% 85%,rgba(30,40,110,.35),transparent 60%),radial-gradient(ellipse at 90% 15%,rgba(90,10,40,.35),transparent 55%)}
+#glow.on{opacity:1;animation:pulse 7s ease-in-out infinite}
+@keyframes pulse{50%{filter:brightness(1.25)}}
+#greeting{position:fixed;z-index:3;left:0;right:0;bottom:calc(3vh + env(safe-area-inset-bottom,0px));margin:0;padding:0 14px;text-align:center;
+ font:italic 600 clamp(26px,4.4vw,54px)/1.25 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em;
+ background:linear-gradient(90deg,#fff,#ffc1dc,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;
+ filter:drop-shadow(0 0 12px #ff4f9a99);opacity:0;transform:translateY(14px);transition:opacity 2s,transform 2s;pointer-events:none}
+#greeting.on{opacity:1;transform:none}
